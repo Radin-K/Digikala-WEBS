@@ -18,3 +18,4 @@ where the title and where the price and url are. Finally, I was getting somewher
 I figured it would be better if I use something like panda, and finally it's better. Honestly this script has room for more improvements
 and in the near future im going to update this script. I can make that the data can be extracted into an Excel file with the date of the item, and maybe I can customize it so that it can show more than one page and even ask the user for an input so that you can search manually what ever you want.
 I'll try update it in the near future.
+"# Digikala-WEBS" 
